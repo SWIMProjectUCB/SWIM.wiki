@@ -1,6 +1,7 @@
 # SWIM -- Statistical Workload Injector for MapReduce
 
 Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
+
 {ychen2, alspaugh, randy} [at] eecs [dot] berkeley [dot] edu, (1) aganapathi [at] splunk [dot] com, (2) rean [at] vmware [dot] com.
 
 Version 1.3. Released August 2011.
