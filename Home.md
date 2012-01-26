@@ -1,9 +1,11 @@
+# SWIM -- Statistical Workload Injector for MapReduce
+
 Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 {ychen2, alspaugh, randy} [at] eecs [dot] berkeley [dot] edu, (1) aganapathi [at] splunk [dot] com, (2) rean [at] vmware [dot] com.
 
 Version 1.3. Released August 2011.
 
-# Overview
+## Overview
 
 MapReduce systems face enormous challenges due to increasing growth, diversity, and consolidation of the data and computation involved. Provisioning, configuring, and managing large-scale MapReduce clusters require realistic, workload-specific performance insights that existing MapReduce benchmarks are ill-equipped to supply. SWIM includes a set of tools to 1. synthesize representative workloads by sampling MapReduce cluster traces, and 2. execute the synthetic workloads with low performance overhead using existing MapReduce infrastructure.
 
