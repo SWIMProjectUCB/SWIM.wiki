@@ -12,7 +12,7 @@ MapReduce systems face enormous challenges due to increasing growth, diversity, 
 
 We believe MapReduce cluster operators can use SWIM to accomplish a variety of previously challenging tasks. For example, operators can anticipate the workload growth in different data or computational dimensions, provision the added resources just in time, instead of over-provisioning with wasteful extra capacity. Operators can also select highly specific configurations optimized for different kinds of jobs within a workload, instead of having uniform configurations optimized for a "common case" that may not exist. Operators can also anticipate the impact of consolidating different workloads onto the same cluster. Operators can also systematically quantify the superposition of different workloads across many workload characteristics.
 
-You can learn more about SWIM from our IEEE MASCOTS 2011 paper The Case for Evaluating MapReduce Performance Using Workload Suites.
+You can learn more about SWIM from our IEEE MASCOTS 2011 paper [The Case for Evaluating MapReduce Performance Using Workload Suites](http://www.eecs.berkeley.edu/~ychen2/professional/MapReduceWorkloadMASCOTSPublished.pdf).
 
 This page contains an early release of SWIM, and we expect to populate this page with additional workloads, examples, use cases, and success stories as they become available. We appreciate all comments, suggestions, and bug fix requests. 
 
