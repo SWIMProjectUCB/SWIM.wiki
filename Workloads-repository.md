@@ -11,7 +11,7 @@ These workloads are one day in duration, and contains 24 historical trace sample
 
 `FB-2009` comes from historical Hadoop traces on a 600-machine cluster at Facebook. The original trace spans 6 months from May 2009 to October 2009, and contains roughly 1 million jobs. 
 
-`FB-2010` comes from historical Hadoop traces on a 3000-machine Hadoop cluster. The original trace spans 1.5 months from October 2010 to November 2010, and also contains roughly 1 million jobs.
+`FB-2010` comes from historical Hadoop traces on the same cluster at Facebook, now grown to 3000 machines. The original trace spans 1.5 months from October 2010 to November 2010, and also contains roughly 1 million jobs.
 
 File format: Tab separated fields, one record per row per job, each row contains fields in the following order:
 
