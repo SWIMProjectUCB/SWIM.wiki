@@ -7,7 +7,11 @@ Currently there are three pre-synthesized day-long workloads and another short d
 * [FB-2010_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2010_samples_24_times_1hr_0.tsv)
 * [FB-2009_samples_24_times_1hr_0_first50jobs.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0_first50jobs.tsv) (for testing)
 
-They are synthesized from historical Facebook production cluster traces in 2009 and 2010 respectively. They are one day in duration, and contains 24 historical trace samples, each of 1 hour long. FB-2009 original trace comes from a 600-machine Hadoop cluster, spans 6 months from May 2009 to October 2009, and contains roughly 1 million jobs. FB-2010 original trace comes from a 3000-machine Hadoop cluster, spans 1.5 months from October 2010 to November 2010, and contains roughly 1 million jobs.
+These workloads are one day in duration, and contains 24 historical trace samples, each of 1 hour long. 
+
+`FB-2009` comes from historical Hadoop traces on a 600-machine cluster at Facebook. The original trace spans 6 months from May 2009 to October 2009, and contains roughly 1 million jobs. 
+
+`FB-2010` comes from historical Hadoop traces on a 3000-machine Hadoop cluster. The original trace spans 1.5 months from October 2010 to November 2010, and also contains roughly 1 million jobs.
 
 File format: Tab separated fields, one record per row per job, each row contains fields in the following order:
 
