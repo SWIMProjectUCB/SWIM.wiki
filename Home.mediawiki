@@ -1,4 +1,4 @@
-# SWIM -- Statistical Workload Injector for MapReduce
+= SWIM -- Statistical Workload Injector for MapReduce =
 
 Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
@@ -6,13 +6,13 @@ Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
 Version 1.4. Released January 2012.
 
-## Overview
+== Overview ==
 
 MapReduce systems face enormous challenges due to increasing growth, diversity, and consolidation of the data and computation involved. Provisioning, configuring, and managing large-scale MapReduce clusters require realistic, workload-specific performance insights that existing MapReduce benchmarks are ill-equipped to supply. SWIM includes 
 
-1. Repository of real life MapReduce workloads from production systems. 
-2. Workload synthesis tools to generate representative test workloads by sampling historical MapReduce cluster traces.
-3. Workload replay tools to execute the historical or test workloads with low performance overhead.
+# Repository of real life MapReduce workloads from production systems. 
+# Workload synthesis tools to generate representative test workloads by sampling historical MapReduce cluster traces.
+# Workload replay tools to execute the historical or test workloads with low performance overhead.
 
 SWIM enables rigorous performance measurement of MapReduce systems. SWIM contains suites of workloads of thousands of jobs, with complex data, arrival, and computation patterns. This represents an advance over previous MapReduce pseudo-benchmarks of limited diversity and scope. SWIM informs both highly targeted, workload specific optimizations, as well as designs that intend to bring general benefit. 
 
@@ -24,13 +24,13 @@ You can learn more about SWIM from our IEEE MASCOTS 2011 paper [The Case for Eva
 
 This page contains an early release of SWIM, and we expect to populate this page with additional workloads and examples as they become available. We welcome and appreciate all comments, suggestions, bug fix requests, use cases, and success stories. 
 
-## Download SWIM
+== Download SWIM ==
 
 SWIM is currently open-source under the New BSD License, except for files derived from Apache Hadoop, which are under the Apache License 2.0.
 
 Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/downloads). 
 
-## Next 
+== Next ==
 
 [[Analyze historical cluster traces and synthesize representative workload]] 
 
