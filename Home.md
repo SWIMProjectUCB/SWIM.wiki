@@ -1,4 +1,4 @@
-# SWIM -- Statistical Workload Injector for MapReduce
+h1 SWIM -- Statistical Workload Injector for MapReduce
 
 Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
@@ -6,7 +6,7 @@ Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
 Version 1.4. Released January 2012.
 
-## Overview
+h2 Overview
 
 MapReduce systems face enormous challenges due to increasing growth, diversity, and consolidation of the data and computation involved. Provisioning, configuring, and managing large-scale MapReduce clusters require realistic, workload-specific performance insights that existing MapReduce benchmarks are ill-equipped to supply. SWIM includes 
 
@@ -24,9 +24,18 @@ You can learn more about SWIM from our IEEE MASCOTS 2011 paper [The Case for Eva
 
 This page contains an early release of SWIM, and we expect to populate this page with additional workloads and examples as they become available. We welcome and appreciate all comments, suggestions, bug fix requests, use cases, and success stories. 
 
-## Download SWIM
+h2 Download SWIM
 
 SWIM is currently open-source under the New BSD License, except for files derived from Apache Hadoop, which are under the Apache License 2.0.
 
 Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/downloads). 
 
+h2 Next 
+
+[[Analyze historical cluster traces and synthesize representative workload]] 
+
+[[Workloads repository]]
+
+[[Performance measurement by executing synthetic or historical workloads]]
+
+Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
