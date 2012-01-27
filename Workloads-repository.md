@@ -3,7 +3,9 @@ The SWIM workload repository is expanding. We will add more workloads here as we
 Currently there are three pre-synthesized day-long workloads and another short duration test workload: 
 
 [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv)
+
 [FB-2009_samples_24_times_1hr_1.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_1.tsv)
+
 [FB-2010_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2010_samples_24_times_1hr_0.tsv)
 
 [FB-2009_samples_24_times_1hr_0_first50jobs.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0_first50jobs.tsv) (for testing)
@@ -12,12 +14,12 @@ They are synthesized from historical Facebook production cluster traces in 2009 
 
 File format: Tab separated fields, one record per row per job, each row contains fields in the following order:
 
-{new_unique_job_id}
-{submit_time_seconds} (relative to the start of the workload)
-{inter_job_submit_gap_seconds}
-{map_input_bytes}
-{shuffle_bytes}
-{reduce_output_bytes}
+`new_unique_job_id`
+`submit_time_seconds` (relative to the start of the workload)
+`inter_job_submit_gap_seconds`
+`map_input_bytes`
+`shuffle_bytes`
+`reduce_output_bytes`
 
 This is the same format as the output of [WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl). 
 
