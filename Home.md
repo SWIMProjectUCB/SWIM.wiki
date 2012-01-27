@@ -30,6 +30,3 @@ SWIM is currently open-source under the New BSD License, except for files derive
 
 Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/downloads). 
 
-## Possible Use Cases
-
-SWIM 
