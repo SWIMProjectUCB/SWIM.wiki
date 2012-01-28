@@ -1,6 +1,8 @@
+Standard first steps in the Hadoop workload analysis process involves extracting per job statistics from job history logs, and synthesizing representative test workloads from historical trace data. These shorter duration test workloads can then drive performance comparisons on real life, production systems. 
+
 ## Step 1. Parse historical Hadoop logs
 
-This is the first step in the workload analysis process. SWIM contains a tool to parse the job history logs created in the default Hadoop logging format. 
+This tool parses Hadoop job history logs created in the default Hadoop logging format. 
 
 [parse-hadoop-jobhistory.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/parse-hadoop-jobhistory.pl)
 
@@ -29,7 +31,7 @@ For example, one could parse the Facebook history logs by calling
 
     perl parse-hadoop-jobhistory.pl FB-2009_LogRepository > FacebookTrace.tsv 
 
-The subsequent output can be directly fed into Step 2.
+The subsequent output can be directly fed into Step 2. Alternately, human analysts can use the output to distill other insights. 
 
 ## Step 2. Synethsizes workloads by sampling historical Hadoop trace
 
