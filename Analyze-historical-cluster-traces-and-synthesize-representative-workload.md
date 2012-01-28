@@ -1,6 +1,7 @@
+
 ## Step 1. Synethsizes workloads by sampling a Hadoop trace
 
-WorkloadSynthesis.pl
+[WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl)
 
 Usage:
 
@@ -45,7 +46,7 @@ Arguments in the above:
 * `traceStart` Start time of the trace (epoch format)
 * `traceEnd` End time of the trace (epoch format)
 
-E.g., FB-2009_samples_24_times_1hr_0.tsv and FB-2009_samples_24_times_1hr_0.tsv were created by running
+E.g., [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv) and [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv) were created by running
 
     perl WorkloadSynthesis.pl 
         --inPath=FacebookTrace 
