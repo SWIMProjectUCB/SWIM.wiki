@@ -42,4 +42,4 @@ Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/M
 
 ## Acknowledgements
 
-We thank the various industry partners and government sponsors of UC Berkeley [RAD Lab](http://radlab.cs.berkeley.edu/sponsors) and its successor [AMP Lab](https://amplab.cs.berkeley.edu/sponsors/) for their support and feedback on the initial versions of SWIM. 
+We thank the various industry partners and government sponsors of UC Berkeley [Reliable, Adaptive, and Distribtued systems Laboratory](http://radlab.cs.berkeley.edu/sponsors) and its successor [Algorithms, Machines, and People Laboratory](https://amplab.cs.berkeley.edu/sponsors/) for their support and feedback on the initial versions of SWIM. 
