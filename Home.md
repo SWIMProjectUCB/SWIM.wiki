@@ -39,3 +39,7 @@ Please use either the git repository directly or [download the repository as a c
 [[Performance measurement by executing synthetic or historical workloads]]
 
 Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
+
+## Acknowledgements
+
+We thank the various industry partners and government sponsors of UC Berkeley [RAD Lab](http://radlab.cs.berkeley.edu/sponsors) and its successor [AMP Lab](https://amplab.cs.berkeley.edu/sponsors/) for their support and feedback on the initial versions of SWIM. 
