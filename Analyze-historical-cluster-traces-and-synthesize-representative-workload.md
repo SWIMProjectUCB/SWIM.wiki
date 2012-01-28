@@ -1,4 +1,5 @@
-Synethsizes workloads by sampling a Hadoop trace
+## Step 1. Synethsizes workloads by sampling a Hadoop trace
+
 WorkloadSynthesis.pl
 
 Usage:
