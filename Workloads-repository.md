@@ -15,12 +15,12 @@ These workloads are one day in duration, and contains 24 historical trace sample
 
 File format: Tab separated fields, one record per row per job, each row contains fields in the following order:
 
-1. `new_unique_job_id`
-2. `submit_time_seconds` (relative to the start of the workload)
-3. `inter_job_submit_gap_seconds`
-4. `map_input_bytes`
-5. `shuffle_bytes`
-6. `reduce_output_bytes`
+    1. new_unique_job_id
+    2. submit_time_seconds (relative to the start of the workload)
+    3. inter_job_submit_gap_seconds
+    4. map_input_bytes
+    5. shuffle_bytes
+    6. reduce_output_bytes
 
 This is the same format as the output of [WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl). 
 
