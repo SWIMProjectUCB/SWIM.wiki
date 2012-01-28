@@ -1,4 +1,3 @@
-
 ## Step 1. Synethsizes workloads by sampling a Hadoop trace
 
 [WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl)
@@ -30,6 +29,8 @@ Arguments in the above:
         map_time_task_seconds (2 tasks of 10 seconds = 20 task-seconds)
         red_time_task_seconds
         total_time_task_seconds
+
+Additional fields would not trigger error but would be ignored. 
 
 * `outPrefix` Prefix of synthetic workloads output files. Output format: Tab separated fields, one record per row per job, each row contains fields in the following order:
 
