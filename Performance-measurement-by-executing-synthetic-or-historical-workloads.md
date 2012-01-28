@@ -77,6 +77,13 @@ For example, the scripts in [scriptsTest/](https://github.com/SWIMProjectUCB/SWI
            WorkGen.jar
            '/usr/lib/hadoop-0.20.2/conf/workGenKeyValue_conf.xsl'
      
+Those scripts launch the first 50 jobs in the day-long Facebook-like workload, pre-synthesized for testing the cluster setup. The primary script is run-jobs-all.sh That in turns calls run-jobs-$i.sh at appropriate times. 
 
 Make sure to "chmod +x" the shell scripts generated. 
+
+## Step 2. Prepare Hadoop cluster
+
+Install Hadoop and setup a cluster.
+
+Copy [randomwriter_conf.xsl](https://github.com/SWIMProjectUCB/SWIM/tree/master/workloadSuite/randomwriter_conf.xsl) and [workGenKeyValue_conf.xsl](https://github.com/SWIMProjectUCB/SWIM/tree/master/workloadSuite/workGenKeyValue_conf.xsl) to the ${HADOOP_HOME}/conf/ folder, or somewhere else appropriate for your setup.  
 
