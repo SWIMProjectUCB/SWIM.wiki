@@ -40,6 +40,8 @@ Please use either the git repository directly or [download the repository as a c
 
 Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
 
+[CHANGELOG and prior improvements to SWIM](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/CHANGELOG)
+
 ## Acknowledgements
 
 We thank the various industry partners and government sponsors of UC Berkeley [Reliable, Adaptive, and Distribtued systems Laboratory](http://radlab.cs.berkeley.edu/sponsors) and its successor [Algorithms, Machines, and People Laboratory](https://amplab.cs.berkeley.edu/sponsors/) for their support and feedback on the initial versions of SWIM. 
