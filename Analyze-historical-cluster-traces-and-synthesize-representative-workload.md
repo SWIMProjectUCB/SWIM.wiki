@@ -1,4 +1,39 @@
-## Step 1. Synethsizes workloads by sampling a Hadoop trace
+## Step 1. Parse historical Hadoop logs
+
+This is the first step in the workload analysis process. SWIM contains a tool to parse the job history logs created in the default Hadoop logging format. 
+
+[parse-hadoop-jobhistory.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/parse-hadoop-jobhistory.pl)
+
+Usage:
+
+    perl parse-hadoop-jobhistory.pl [job history dir] > outputFile.tsv
+
+This script prints the output to STDOUT, which can then be piped to file or consumed for further analysis. The output format is tab separated values (.tsv), one row per job. The output fields are: 
+
+       1.  unique_job_id
+       2.  job_name
+       3.  map_input_bytes
+       4.  shuffle_bytes
+       5.  reduce_output_bytes
+       6.  submit_time_seconds (epoch format)
+       7.  duration_seconds
+       8.  map_time_task_seconds (2 tasks of 10 seconds = 20 task-seconds)
+       9.  red_time_task_seconds
+       10. total_time_task_seconds
+       11. map_tasks_count     
+       12. reduce_tasks_count
+       13. hdfs_input_path (if available in history log directory)
+       14. hdfs_output_path (if available in history log directory)
+
+For example, one could parse the Facebook history logs by calling 
+
+    perl parse-hadoop-jobhistory.pl FB-2009_LogRepository > FacebookTrace.tsv 
+
+The subsequent output can be directly fed into Step 2.
+
+## Step 2. Synethsizes workloads by sampling historical Hadoop trace
+
+This step synthesizes representative workloads of short duration using potentially months of trace data parsed by Step 1 previously. The key synthesis technique is continuous time window sampling in multiple dimensions. Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) explains this method in more detail. 
 
 [WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl)
 
@@ -50,7 +85,7 @@ Additional fields would not trigger error but would be ignored.
 E.g., [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv) and [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv) were created by running
 
     perl WorkloadSynthesis.pl 
-        --inPath=FacebookTrace 
+        --inPath=FacebookTrace.tsv 
         --outPrefix=FB-2009_samples_24_times_1hr_ 
         --repeats=2 
         --samples=24 
