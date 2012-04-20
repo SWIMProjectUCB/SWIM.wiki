@@ -66,6 +66,11 @@ Arguments in the above:
         map_time_task_seconds (2 tasks of 10 seconds = 20 task-seconds)
         red_time_task_seconds
         total_time_task_seconds
+        map_tasks_count (optional)    
+        reduce_tasks_count (optional)
+        hdfs_input_path (optional)
+        hdfs_output_path (optional)
+
 
 Additional fields would not trigger error but would be ignored. 
 
