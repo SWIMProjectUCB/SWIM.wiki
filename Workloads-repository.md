@@ -5,6 +5,7 @@ Currently there are three pre-synthesized day-long workloads and another short d
 * [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv)
 * [FB-2009_samples_24_times_1hr_1.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_1.tsv)
 * [FB-2010_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2010_samples_24_times_1hr_0.tsv)
+* [FB-2010_samples_24_times_1hr_withInputPaths_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2010_samples_24_times_1hr_withInputPaths_0.tsv)
 * [FB-2009_samples_24_times_1hr_0_first50jobs.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0_first50jobs.tsv) (for testing)
 
 These workloads are one day in duration, and contains 24 historical trace samples, each of 1 hour long. 
@@ -21,6 +22,7 @@ File format: Tab separated fields, one record per row per job, each row contains
     4. map_input_bytes
     5. shuffle_bytes
     6. reduce_output_bytes
+    7. anonymized_input_path (only FB-2010_samples_24_times_1hr_withInputPaths_0.tsv)
 
 This is the same format as the output of [WorkloadSynthesis.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/WorkloadSynthesis.pl). 
 
