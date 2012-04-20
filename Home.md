@@ -4,6 +4,8 @@ Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
 {ychen2, alspaugh, randy} [at] eecs [dot] berkeley [dot] edu, (1) aganapathi [at] splunk [dot] com, (2) rean [at] vmware [dot] com.
 
+Additional contributions from Madalin Mihailescu (madalin@cs.toronto.edu).
+
 Version 1.4. Released January 2012.
 
 ## Overview 
