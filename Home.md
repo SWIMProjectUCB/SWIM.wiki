@@ -6,7 +6,7 @@ Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
 Additional contributions from Madalin Mihailescu (madalin@cs.toronto.edu).
 
-Version 1.4. Released January 2012.
+Last update April 2012.
 
 ## Overview 
 
