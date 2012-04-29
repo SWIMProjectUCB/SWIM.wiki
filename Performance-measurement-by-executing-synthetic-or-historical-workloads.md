@@ -132,3 +132,36 @@ A quick way to extract the duration of each job:
   done
 
 The per-job duration data is now ready for further performance analysis. 
+
+A more sophisticated analysis tool is [parse-hadoop-jobhistory.pl](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/parse-hadoop-jobhistory.pl).
+
+This is the same tool as that used in Step 1 of [Analyze historical cluster traces and synthesize representative workload](https://github.com/SWIMProjectUCB/SWIM/wiki/Analyze-historical-cluster-traces-and-synthesize-representative-workload).
+
+This tool parses Hadoop job history logs created in the default Hadoop logging format. 
+
+Usage:
+
+    perl parse-hadoop-jobhistory.pl [job history dir] > outputFile.tsv
+
+This script prints the output to STDOUT, which can then be piped to file or consumed for further analysis. The output format is tab separated values (.tsv), one row per job. The output fields are: 
+
+       1.  unique_job_id
+       2.  job_name
+       3.  map_input_bytes
+       4.  shuffle_bytes
+       5.  reduce_output_bytes
+       6.  submit_time_seconds (epoch format)
+       7.  duration_seconds
+       8.  map_time_task_seconds (2 tasks of 10 seconds = 20 task-seconds)
+       9.  red_time_task_seconds
+       10. total_time_task_seconds
+       11. map_tasks_count     
+       12. reduce_tasks_count
+       13. hdfs_input_path (if available in history log directory)
+       14. hdfs_output_path (if available in history log directory)
+
+For example, one could parse the Facebook history logs by calling 
+
+    perl parse-hadoop-jobhistory.pl FB-2009_LogRepository > FacebookTrace.tsv 
+
+The subsequent output can be directly fed into Step 2 of [Analyze historical cluster traces and synthesize representative workload](https://github.com/SWIMProjectUCB/SWIM/wiki/Analyze-historical-cluster-traces-and-synthesize-representative-workload). Alternately, human analysts can use the output for more extensive analysis. 
