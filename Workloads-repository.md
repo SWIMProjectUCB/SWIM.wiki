@@ -1,6 +1,6 @@
 The SWIM workload repository is expanding. We will add more workloads here as we obtain approval to release them.
 
-Currently there are three pre-synthesized day-long workloads and another short duration test workload: 
+Currently there are four previously synthesized day-long workloads and another short duration test workload: 
 
 * [FB-2009_samples_24_times_1hr_0.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_0.tsv)
 * [FB-2009_samples_24_times_1hr_1.tsv](https://github.com/SWIMProjectUCB/SWIM/blob/master/workloadSuite/FB-2009_samples_24_times_1hr_1.tsv)
