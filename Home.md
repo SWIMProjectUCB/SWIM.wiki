@@ -4,9 +4,9 @@ Yanpei Chen, Sara Alspaugh, Archana Ganapathi (1), Rean Griffith (2), Randy Katz
 
 {ychen2, alspaugh, randy} [at] eecs [dot] berkeley [dot] edu, (1) aganapathi [at] splunk [dot] com, (2) rean [at] vmware [dot] com.
 
-Additional contributions from Madalin Mihailescu (madalin [at] cs [dot] toronto [dot] edu).
+Additional contributions from Madalin Mihailescu (madalin [at] cs [dot] toronto [dot] edu) and Andrew Ferguson (adf [at] cs [dot] brown [dot] edu).
 
-Last update April 2012.
+Last update June 2012.
 
 ## Overview 
 
