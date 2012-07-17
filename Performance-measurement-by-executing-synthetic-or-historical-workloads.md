@@ -83,12 +83,19 @@ Compile the MapReduce job used to write the input data set.
     javac -classpath ${HADOOP_HOME}/hadoop-${HADOOP_VERSION}-core.jar -d hdfsWrite HDFSWrite.java
     jar -cvf HDFSWrite.jar -C hdfsWrite/ .
 
+Note: if you are using MapReduce 2 or above (aka YARN), you should substitute the following `javac` command:
+
+    javac -classpath ${HADOOP_HOME}/share/hadoop/common/\*:${HADOOP_HOME}/share/hadoop/mapreduce/\*:${HADOOP_HOME}/share/hadoop/mapreduce/lib/\* -d hdfsWrite HDFSWrite.java
+
 Compile the MapReduce job used to read/shuffle/write data with prescribed data ratios
 
     mkdir workGen
     javac -classpath ${HADOOP_HOME}/hadoop-${HADOOP_VERSION}-core.jar -d workGen WorkGen.java
     jar -cvf WorkGen.jar -C workGen/ .
 
+Again, when using MapReduce 2, substitute this instead:
+
+    javac -classpath ${HADOOP_HOME}/share/hadoop/common/\*:${HADOOP_HOME}/share/hadoop/mapreduce/\*:${HADOOP_HOME}/share/hadoop/mapreduce/lib/\* -d workGen WorkGen.java
 
 ## Step 4. Execute workload
 
