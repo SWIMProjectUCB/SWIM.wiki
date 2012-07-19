@@ -32,7 +32,7 @@ SWIM is currently open-source under the New BSD License, except for files derive
 
 Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/downloads). 
 
-## Next 
+## Using SWIM
 
 [[Analyze historical cluster traces and synthesize representative workload]] 
 
@@ -46,6 +46,8 @@ Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/M
 
 Please join the [SWIMapReduce-general](https://groups.google.com/forum/#!forum/swimapreduce-general) mailing list for updates on latest developments, and questions/discussions among community members. 
 
+Also please consider adding a brief note on how you are using SWIM to the [[SWIM projects]] page. 
+
 ## Contribute
 
 Please feel free to fork your own version of SWIM, and issue pull requests for any bug fixes, or improvements that you believe would be beneficial to the community. 
@@ -55,3 +57,5 @@ Please feel free to fork your own version of SWIM, and issue pull requests for a
 ## Acknowledgements
 
 We thank the various industry partners and government sponsors of UC Berkeley [Reliable, Adaptive, and Distribtued systems Laboratory](http://radlab.cs.berkeley.edu/sponsors) and its successor [Algorithms, Machines, and People Laboratory](https://amplab.cs.berkeley.edu/sponsors/) for their support and feedback on the initial versions of SWIM. 
+
+We also thank all members of the community for contributing the subsequent improvements. 
