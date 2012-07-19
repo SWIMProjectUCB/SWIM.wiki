@@ -9,3 +9,6 @@ Feel free to add below your SWIM-related project.
   * Cloudera and partners
   * Contact: Yanpei Chen
 
+* Profiling of Big Data frameworks, including via the SWIM benchmark
+  * Brown Univ.
+  * Contact: Andrew Ferguson, Jeff Rasley, Rodrigo Fonseca
