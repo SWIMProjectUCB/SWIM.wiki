@@ -42,6 +42,8 @@ Please use either the git repository directly or [download the repository as a c
 
 Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
 
+Our [VLDB 2012 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadVLDB2012-cameraReady.pdf) talks more about the workloads currently in the SWIM repository, as well as some additional workloads that we're trying to make public. 
+
 ## Community
 
 Please join the [SWIMapReduce-general](https://groups.google.com/forum/#!forum/swimapreduce-general) mailing list for updates on latest developments, and questions/discussions among community members. 
