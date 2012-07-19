@@ -40,9 +40,9 @@ Please use either the git repository directly or [download the repository as a c
 
 [[Performance measurement by executing synthetic or historical workloads]]
 
-Our [IEEE MASCOTS 2011 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
+Our IEEE MASCOTS 2011 paper [The Case for Evaluating MapReduce Performance Using Workload Suites](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf) discusses the scientific/engineering details of the workload synthesis and replay methods. 
 
-Our [VLDB 2012 paper](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadVLDB2012-cameraReady.pdf) talks more about the workloads currently in the SWIM repository, as well as some additional workloads that we're trying to make public. 
+Our VLDB 2012 paper [Interactive Analytical Processing in Big Data Systems: A Cross-Industry Study of MapReduce Workloads](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadVLDB2012-cameraReady.pdf) talks more about the workloads currently in the SWIM repository, as well as some additional workloads that we're trying to make public. 
 
 ## Community
 
