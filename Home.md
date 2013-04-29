@@ -31,7 +31,7 @@ This page contains an early release of SWIM, and we expect to populate this page
 
 SWIM is currently open-source under the New BSD License, except for files derived from Apache Hadoop, which are under the Apache License 2.0.
 
-Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/downloads). 
+Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/archive/master.zip). 
 
 ## Using SWIM
 
