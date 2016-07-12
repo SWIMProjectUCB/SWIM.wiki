@@ -25,11 +25,7 @@ SWIM is currently integrated with Hadoop. The performance and evaluation science
 
 You can learn more about SWIM from our IEEE MASCOTS 2011 paper [The Case for Evaluating MapReduce Performance Using Workload Suites](https://github.com/downloads/SWIMProjectUCB/SWIM/MapReduceWorkloadMASCOTSCameraReady.pdf).
 
-This page contains an early release of SWIM, and we expect to populate this page with additional workloads and examples as they become available. We welcome and appreciate all comments, suggestions, bug fix requests, use cases, and success stories. 
-
-## Download SWIM 
-
-SWIM is currently open-source under the New BSD License, except for files derived from Apache Hadoop, which are under the Apache License 2.0.
+This page contains an early release of SWIM, and we expect to populate this page with additional workloads and examples as they become available. We welcome and appreciate all comments, suggestions, bug fix requests, use cases, and success stories. files derived from Apache Hadoop, which are under the Apache License 2.0.
 
 Please use either the git repository directly or [download the repository as a compressed archive](https://github.com/SWIMProjectUCB/SWIM/archive/master.zip). 
 
